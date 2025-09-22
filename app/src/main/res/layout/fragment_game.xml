@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Timer -->
+    <TextView
+        android:id="@+id/timerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="02:00"
+        android:textSize="18sp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Quiz Group -->
+    <LinearLayout
+        android:id="@+id/quizGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <!-- Question -->
+        <TextView
+            android:id="@+id/questionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:text="Question"
+            android:textSize="20sp" />
+
+        <!-- Options -->
+        <RadioGroup
+            android:id="@+id/optionsGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/option1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="I) Option 1" />
+
+            <RadioButton
+                android:id="@+id/option2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="II) Option 2" />
+
+            <RadioButton
+                android:id="@+id/option3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="III) Option 3" />
+        </RadioGroup>
+    </LinearLayout>
+
+    <!-- Match the Element Group -->
+    <LinearLayout
+        android:id="@+id/matchTheElementGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <!-- Element -->
+        <TextView
+            android:id="@+id/elementText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Element"
+            android:textSize="20sp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Options for Match the Element -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/matchOption1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="I) Option 1"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/matchOption2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="II) Option 2"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/matchOption3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="III) Option 3"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- User Input for Match the Element -->
+        <EditText
+            android:id="@+id/matchUserInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter the answer"
+            android:layout_marginBottom="16dp" />
+    </LinearLayout>
+
+    <!-- Compound Creator Group -->
+    <LinearLayout
+        android:id="@+id/compoundCreatorGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <!-- Elements -->
+        <TextView
+            android:id="@+id/elementsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Elements"
+            android:textSize="20sp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp" />
+
+        <!-- User Input for Compound Creator -->
+        <EditText
+            android:id="@+id/compoundUserInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter the compound"
+            android:layout_marginBottom="16dp" />
+    </LinearLayout>
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/submitButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:layout_gravity="center_horizontal" />
+</LinearLayout>
